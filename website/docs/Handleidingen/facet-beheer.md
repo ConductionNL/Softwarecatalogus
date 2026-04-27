@@ -61,28 +61,32 @@ Facetten worden geconfigureerd via de schema-eigenschappen in OpenRegister.
 ### Navigeren naar facetconfiguratie
 
 1. Log in op het Nextcloud-backend als **admin**
-2. Klik op **OpenRegister** in de linkermenubalk
-3. Ga naar **Registers** in het linkermenu
-4. Selecteer het **Voorzieningen**-register
-5. Klik op het relevante schema (bijv. Applicatie, Dienst, Koppeling)
-6. U ziet de schema-eigenschappen
+2. Klik op **OpenRegister** in de bovenste menubalk
+3. Klik op **Schemas** in het linkermenu
+4. Zoek het relevante schema (bijv. Applicatie, Dienst, Koppeling, Organisatie)
+5. Klik op de **⋯ Actions**-knop bij het schema en kies **Edit**
+6. In het bewerkingsdialoog ziet u het **Properties**-tabblad met alle eigenschappen
 
 ### Een eigenschap als facet instellen
 
-1. Klik op de eigenschap die u als facet wilt tonen
-2. In de eigenschapsinstellingen vindt u de optie **Facetteerbaar** (of vergelijkbaar)
-3. Schakel deze optie in
-4. Sla de wijzigingen op
+1. Klik op de **⋯** (drie puntjes) rechts van de eigenschap die u als facet wilt tonen
+2. Het instellingenpaneel opent met diverse configuratieopties
+3. Schakel de toggle **Facetable** in
+4. Sla de wijzigingen op met **Save**
 
 ![Schema-eigenschap met Facettable checkbox, Facet Title, Facet Description en Facet Order instellingen](./facets/facetFromShemaProeprty.png)
 
 ### Facetlabels aanpassen
 
-De naam die in het filter wordt getoond, komt overeen met de **titel** van de schema-eigenschap. Om een facetlabel te wijzigen:
+Het label dat in het filter op de zoekpagina wordt getoond, kan worden ingesteld via het veld **Facet Title** in de eigenschapsinstellingen. Om een facetlabel te wijzigen:
 
-1. Open de eigenschap in het schema
-2. Wijzig de **titel** (display name) van de eigenschap
-3. Sla op
+1. Navigeer naar het schema via **Schemas** in het linkermenu
+2. Klik op **⋯ Actions** > **Edit** bij het schema
+3. Klik op de **⋯** (drie puntjes) rechts van de eigenschap
+4. Wijzig het veld **Facet Title** naar de gewenste naam
+5. Klik op **Save**
+
+Als het veld **Facet Title** leeg is, wordt de **Title** (weergavenaam) van de eigenschap als facetlabel gebruikt.
 
 De nieuwe naam verschijnt na het vernieuwen van de zoekpagina.
 

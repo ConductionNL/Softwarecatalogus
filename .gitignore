@@ -7,3 +7,5 @@ website/.docusaurus/
 website/.docusaurus/
 website/build/
 
+*.csv
+
